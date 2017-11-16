@@ -10,9 +10,7 @@ Two download options:
 
 ## What's changed or new
 
-**Short Answer**: https://github.com/USDA-FSA/pcp/milestone/1?closed=1. 
-
-**Detailed answer** below. They are either **New** features or **Updated** items. I would **tackle the changes first** to avoid conflicts; most are very simple.
+The **Short Answer** is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. The **Detailed answer** is below, they are either **New** features or **Updated** items. I would **_tackle the changes first_** to avoid conflicts - most are very simple - before diving into the new features.
 
 ### CHANGES or UPDATES
 
