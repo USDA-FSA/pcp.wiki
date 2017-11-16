@@ -10,13 +10,9 @@ Two download options:
 
 ## What's changed or new
 
-### Short Answer
+Short Answer is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. Detailed answer below:
 
-https://github.com/USDA-FSA/pcp/milestone/1?closed=1
-
-### Long answer
-
-#### Phase: Initialize
+### Phase: Initialize
 
 * [Issue](https://github.com/USDA-FSA/pcp/issues/4) 
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_initialize.webm) 
