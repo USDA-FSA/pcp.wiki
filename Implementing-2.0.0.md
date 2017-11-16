@@ -3,18 +3,18 @@ The 2.0.0 update may contain breaking changes since this delivery is quite big, 
 
 ### What's changed or new
 
-The **Short Answer** is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. The **Detailed answer** is below, they are either **New** features or **Updated** items. I would **_tackle the changes first_** to avoid conflicts - most are very simple - before diving into the new features.
+The **Short Answer** is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. The **Detailed answer** is below, they are either **New** features or **Updated** items. I would **_tackle the updates/changes first_** to avoid conflicts - most are very simple - before diving into the new features.
 
-## Getting assets
-
-Two download options:
+## Download
 
 1. [Sharepoint UX Prototype directory](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/)
-1. PCP repo's [Releases](https://github.com/USDA-FSA/pcp/releases/tag/2.0.0)
+1. **or** PCP repo's [Releases](https://github.com/USDA-FSA/pcp/releases/tag/2.0.0)
 
-## CHANGES or UPDATES
+## UPDATED
 
-#### Update fsa-style dependency version
+### Update fsa-style dependency version
+
+You'll want to do this **before doing anything else**
 
 * Ported components, etc
 
