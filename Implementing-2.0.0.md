@@ -14,9 +14,7 @@ The **Short Answer** is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. Th
 
 ### Update fsa-style dependency version
 
-You'll want to do this **before doing anything else**
-
-* Ported components, etc
+You'll need to do this **before doing anything else** below. Follow the steps listed on **[fsa-style-dependency](https://github.com/USDA-FSA/pcp/wiki/Implementing-2.0.0---fsa-style-dependency)**
 
 ### Add labels to Price Discovery
 
