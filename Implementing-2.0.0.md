@@ -47,7 +47,9 @@ Newly-delivered design features.
 
 ### CHANGES or UPDATES
 
-#### (ported pcp > fsa components
+#### Update fsa-style dependency version
+
+* Ported components, etc
 
 #### Add labels to Price Discovery
 
