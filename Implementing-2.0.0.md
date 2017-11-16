@@ -10,40 +10,9 @@ Two download options:
 
 ## What's changed or new
 
-Short Answer is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. Detailed answer below. They are either **New** features or **Updated** items.
+**Short Answer**: https://github.com/USDA-FSA/pcp/milestone/1?closed=1. 
 
-### NEW
-
-Newly-delivered design features.
-
-#### Phase: Initialize
-
-* https://github.com/USDA-FSA/pcp/issues/42
-* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_initialize.webm) 
-* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery.html)
-
-#### Phase: Closing
-* https://github.com/USDA-FSA/pcp/issues/8
-* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_closing.webm) 
-* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_closing.html)
-
-#### Phase: Review
-
-* https://github.com/USDA-FSA/pcp/issues/27 
-* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_review.webm) 
-* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_review.html)
-
-#### Phase: Publish
-
-* https://github.com/USDA-FSA/pcp/issues/3 
-* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_publish.webm) 
-* [UX Prototype]()
-
-#### Empty Adjustments Panel
-
-* https://github.com/USDA-FSA/pcp/issues/34
-* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_empty-adjustment-panel.webm) 
-* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_mapping__empty-state-panel.html)
+**Detailed answer** below. They are either **New** features or **Updated** items. I would **tackle the changes first** to avoid conflicts; most are very simple.
 
 ### CHANGES or UPDATES
 
@@ -82,6 +51,39 @@ Newly-delivered design features.
 #### Sticky table header rows
 
 * https://github.com/USDA-FSA/pcp/issues/29
+
+### NEW
+
+Newly-delivered design features.
+
+#### Phase: Initialize
+
+* https://github.com/USDA-FSA/pcp/issues/42
+* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_initialize.webm) 
+* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery.html)
+
+#### Phase: Closing
+* https://github.com/USDA-FSA/pcp/issues/8
+* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_closing.webm) 
+* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_closing.html)
+
+#### Phase: Review
+
+* https://github.com/USDA-FSA/pcp/issues/27 
+* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_review.webm) 
+* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_review.html)
+
+#### Phase: Publish
+
+* https://github.com/USDA-FSA/pcp/issues/3 
+* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_publish.webm) 
+* [UX Prototype]()
+
+#### Empty Adjustments Panel
+
+* https://github.com/USDA-FSA/pcp/issues/34
+* [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_empty-adjustment-panel.webm) 
+* [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_mapping__empty-state-panel.html)
 
 ----
 
