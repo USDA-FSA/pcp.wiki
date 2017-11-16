@@ -43,6 +43,10 @@ Newly-delivered design features.
 
 #### (ported pcp > fsa components
 
+#### Content Tabs and Stepped Tabs: anchor or button
+
+* https://github.com/USDA-FSA/pcp/issues/36
+
 #### Rift Marker as `<button>`
 
 * https://github.com/USDA-FSA/pcp/issues/17
