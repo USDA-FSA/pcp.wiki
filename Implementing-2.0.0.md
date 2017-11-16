@@ -18,9 +18,24 @@ Short Answer is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. Detailed a
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_initialize.webm) 
 * [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery.html)
 
+### Phase: Publish
+
+* [Issue]() 
+* [Screencast]() 
+* [UX Prototype]()
+
 ### Empty Adjustments Panel
 
 * [Issue](https://github.com/USDA-FSA/pcp/issues/34) 
 * [Screencast](2.0.0_empty-adjustment-panel.webm) 
 * [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_mapping__empty-state-panel.html)
 
+----
+
+TEMPLATE:
+
+### {{TITLE}}
+
+* [Issue]() 
+* [Screencast]() 
+* [UX Prototype]()
