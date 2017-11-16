@@ -7,3 +7,14 @@ Two download options:
 
 1. [Sharepoint UX Prototype directory](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/dev/workflow_discovery.html)
 1. PCP repo's [Releases](https://github.com/USDA-FSA/pcp/releases/tag/2.0.0)
+
+## What's changed or new
+
+### Short Answer
+
+https://github.com/USDA-FSA/pcp/milestone/1?closed=1
+
+### Long answer
+
+(list them out)
+
