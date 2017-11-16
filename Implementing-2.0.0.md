@@ -14,7 +14,7 @@ The **Short Answer** is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. Th
 
 ### 1. Update fsa-style dependency version
 
-Follow the steps listed on **[fsa-style-dependency](https://github.com/USDA-FSA/pcp/wiki/Implementing-2.0.0---fsa-style-dependency)** You must do this **before doing anything else** below. 
+Follow the steps listed on **[fsa-style-dependency](https://github.com/USDA-FSA/pcp/wiki/Implementing-2.0.0---fsa-style-dependency)** You must do this **before doing anything else** below. The remaining "Updated" items below are pretty simple, primarily search-and-replace.
 
 ### 2. Anchor link vs flat button
 
