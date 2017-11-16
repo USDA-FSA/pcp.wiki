@@ -79,6 +79,10 @@ Newly-delivered design features.
 
 * https://github.com/USDA-FSA/pcp/issues/10
 
+#### Sticky table header rows
+
+* https://github.com/USDA-FSA/pcp/issues/29
+
 ----
 
 TEMPLATE:
