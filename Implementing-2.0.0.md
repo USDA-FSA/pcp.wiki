@@ -22,7 +22,7 @@ Two download options:
 
 #### Add labels to Price Discovery
 
-* https://github.com/USDA-FSA/pcp/issues/9, https://github.com/USDA-FSA/pcp/issues/38
+* https://github.com/USDA-FSA/pcp/issues/9 and https://github.com/USDA-FSA/pcp/issues/38
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_discovery-labels.webm) 
 * UX Prototype: 
     * [Mixed](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery.html)
