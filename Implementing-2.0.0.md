@@ -1,5 +1,5 @@
 ## Summary
-The 2.0.0 update may contain breaking changes, so this page was set up to document as much as possible steps to be taken my the PCP dev team to implement
+The 2.0.0 update may contain breaking changes since this delivery is quite big, so this page was set up to document as much as possible steps to be taken my the PCP dev team to implement
 
 ## Getting assets
 
@@ -16,5 +16,7 @@ https://github.com/USDA-FSA/pcp/milestone/1?closed=1
 
 ### Long answer
 
-(list them out)
+#### Phase: Initialize
 
+* 
+* Issue: https://github.com/USDA-FSA/pcp/issues/4
