@@ -22,6 +22,11 @@ Newly-delivered design features.
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_initialize.webm) 
 * [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery.html)
 
+### Phase: Closing
+* https://github.com/USDA-FSA/pcp/issues/8
+* [Screencast]() 
+* [UX Prototype]()
+
 #### Phase: Publish
 
 * https://github.com/USDA-FSA/pcp/issues/3 
@@ -37,7 +42,8 @@ Newly-delivered design features.
 ### CHANGES or UPDATES
 
 #### Rift Marker as `<button>`
-https://github.com/USDA-FSA/pcp/issues/17
+
+* https://github.com/USDA-FSA/pcp/issues/17
 ----
 
 TEMPLATE:
