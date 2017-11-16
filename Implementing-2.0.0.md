@@ -10,26 +10,34 @@ Two download options:
 
 ## What's changed or new
 
-Short Answer is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. Detailed answer below:
+Short Answer is https://github.com/USDA-FSA/pcp/milestone/1?closed=1. Detailed answer below. They are either **New** features or **Updated** items.
 
-### Phase: Initialize
+### NEW
+
+Newly-delivered design features.
+
+#### Phase: Initialize
 
 * https://github.com/USDA-FSA/pcp/issues/42
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_initialize.webm) 
 * [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery.html)
 
-### Phase: Publish
+#### Phase: Publish
 
 * https://github.com/USDA-FSA/pcp/issues/3 
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_publish.webm) 
 * [UX Prototype]()
 
-### Empty Adjustments Panel
+#### Empty Adjustments Panel
 
 * https://github.com/USDA-FSA/pcp/issues/34
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_empty-adjustment-panel.webm) 
 * [UX Prototype](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_mapping__empty-state-panel.html)
 
+### CHANGES or UPDATES
+
+#### Rift Marker as `<button>`
+https://github.com/USDA-FSA/pcp/issues/17
 ----
 
 TEMPLATE:
