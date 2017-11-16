@@ -1,5 +1,5 @@
 ## Summary
-The 2.0.0 update may contain breaking changes since this delivery is quite big, so this page was set up to document as much as possible steps to be taken my the PCP dev team to implement
+The 2.0.0 update is pretty significant and may contain breaking changes, so this page was set up to document primary steps to be taken by the PCP dev team to implement changes _and_ new features.
 
 ### What's changed or new
 
