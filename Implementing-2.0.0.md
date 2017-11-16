@@ -1,1 +1,9 @@
-Welcome to the pcp wiki!
+## Summary
+The 2.0.0 update may contain breaking changes, so this page was set up to document as much as possible steps to be taken my the PCP dev team to implement
+
+## Getting assets
+
+Two download options:
+
+1. [Sharepoint UX Prototype directory](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/dev/workflow_discovery.html)
+1. PCP repo's [Releases](https://github.com/USDA-FSA/pcp/releases/tag/2.0.0)
