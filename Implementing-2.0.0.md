@@ -69,6 +69,10 @@ Newly-delivered design features.
 
 * https://github.com/USDA-FSA/pcp/issues/17
 
+### Title Action Bar button is now _large_
+
+* https://github.com/USDA-FSA/pcp/issues/19
+
 ----
 
 TEMPLATE:
