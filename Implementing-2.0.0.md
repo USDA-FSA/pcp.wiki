@@ -55,6 +55,10 @@ Newly-delivered design features.
 * [Screencast](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/screencasts/2.0.0_discovery-labels.webm) 
 * UX Prototype: [Mixed](https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery.html), [https://sharepoint.fsa.usda.net/mgr/itsd/architecture/EA_Team/Shared%20Documents/ARCHITECTURE%20DOMAINS/LOB%20-%20Commodity%20Ops/PCP%20II%20Project/UX/Design/prototypes/master/workflow_discovery__complete.html](All Complete)
 
+#### Anchor link vs flat button
+
+* https://github.com/USDA-FSA/pcp/issues/30
+
 #### Content Tabs and Stepped Tabs: anchor or button
 
 * https://github.com/USDA-FSA/pcp/issues/36
@@ -62,6 +66,7 @@ Newly-delivered design features.
 #### Rift Marker as `<button>`
 
 * https://github.com/USDA-FSA/pcp/issues/17
+
 ----
 
 TEMPLATE:
